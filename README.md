@@ -1,6 +1,6 @@
 # Lena Music Academy
 
-See [ARCHITECTURE.md](ARCHITECTURE.md) for the agreed technology direction and implementation roadmap.
+See the [documentation index](doc/README.md) for the architecture decisions, implementation change records, and verification results.
 
 ## Foundation development
 

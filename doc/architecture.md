@@ -340,7 +340,7 @@ lena-music/
     media/
   prisma/                 # Schema and migrations, or owned by the API
   infrastructure/         # Deployment configuration
-  ARCHITECTURE.md
+  doc/                    # Architecture and implementation change records
   README.md
 ```
 
