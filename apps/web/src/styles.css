@@ -1,0 +1,18 @@
+:root {
+  color-scheme: light;
+  --color-background: #f7f5f0;
+  --color-text: #242927;
+  --color-surface: #fff;
+  --color-accent: #385b4d;
+  --space-page: clamp(1rem, 5vw, 4rem);
+  font-family: system-ui, sans-serif;
+  background: var(--color-background);
+  color: var(--color-text);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.8; }
+.site-header { padding: 1rem var(--space-page); background: var(--color-surface); }
+.site-header a { color: var(--color-accent); font-weight: 700; text-decoration: none; }
+.intro { padding: 5rem var(--space-page); max-width: 70rem; margin-inline: auto; }
+.intro h1 { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.4; margin-block: 0 1rem; }
