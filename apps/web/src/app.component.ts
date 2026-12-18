@@ -1,11 +1,11 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { RouterLink, RouterOutlet } from '@angular/router';
 
 @Component({
   selector: 'lena-root',
-  imports: [RouterOutlet],
+  imports: [RouterLink, RouterOutlet],
   template: `
-    <header class="site-header"><a href="/">آکادمی موسیقی لنا</a></header>
+    <header class="site-header"><a routerLink="/">آکادمی موسیقی لنا</a><a routerLink="/login">ورود</a></header>
     <main><router-outlet /></main>
   `,
 })

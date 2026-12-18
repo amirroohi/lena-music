@@ -2,24 +2,30 @@
   "name": "@lena/api",
   "private": true,
   "scripts": {
+    "predev": "prisma generate",
     "dev": "tsx watch src/main.ts",
+    "prebuild": "prisma generate",
     "build": "tsc -p tsconfig.json",
     "start": "node dist/main.js",
     "db:validate": "prisma validate",
-    "db:migrate": "prisma migrate dev"
+    "db:migrate": "prisma migrate dev",
+    "preowner:create": "prisma generate",
+    "owner:create": "tsx src/bootstrap-owner.ts"
   },
   "dependencies": {
     "@nestjs/common": "^11.0.0",
     "@nestjs/core": "^11.0.0",
     "@nestjs/platform-express": "^11.0.0",
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "dotenv": "^17.0.0",
     "reflect-metadata": "^0.2.2",
-    "rxjs": "^7.8.2",
-    "dotenv": "^17.0.0"
+    "rxjs": "^7.8.2"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
-    "tsx": "^4.20.0",
     "prisma": "^7.0.0",
+    "tsx": "^4.20.0",
     "typescript": "~5.9.3"
   }
 }

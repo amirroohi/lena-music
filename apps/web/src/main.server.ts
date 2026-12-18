@@ -5,7 +5,10 @@ import { AppComponent } from './app.component';
 import { appConfig } from './app.config';
 
 const config = mergeApplicationConfig(appConfig, {
-  providers: [provideServerRendering(withRoutes([{ path: '**', renderMode: RenderMode.Prerender }]))],
+  providers: [provideServerRendering(withRoutes([
+    { path: '', renderMode: RenderMode.Prerender },
+    { path: '**', renderMode: RenderMode.Client },
+  ]))],
 });
 
 export default (context: BootstrapContext) => bootstrapApplication(AppComponent, config, context);

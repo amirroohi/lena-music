@@ -16,3 +16,25 @@ body { margin: 0; line-height: 1.8; }
 .site-header a { color: var(--color-accent); font-weight: 700; text-decoration: none; }
 .intro { padding: 5rem var(--space-page); max-width: 70rem; margin-inline: auto; }
 .intro h1 { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.4; margin-block: 0 1rem; }
+.site-header { display: flex; justify-content: space-between; align-items: center; }
+.panel { background: var(--color-surface); padding: 1.5rem; border: 1px solid #dedfd9; border-radius: .75rem; margin-block: 1rem; }
+.login-panel { max-width: 28rem; margin: 4rem auto; }
+form { display: grid; gap: 1rem; }
+label { display: grid; gap: .35rem; }
+input, select, button { font: inherit; border: 1px solid #c6ccc7; border-radius: .4rem; padding: .55rem .8rem; }
+button { cursor: pointer; color: white; background: var(--color-accent); border-color: var(--color-accent); }
+button:disabled { opacity: .6; cursor: wait; }
+button.secondary { background: white; color: var(--color-accent); }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid #385b4d; outline-offset: 3px; }
+.error { color: #a32121; }
+.admin-layout { display: grid; grid-template-columns: 15rem minmax(0, 1fr); min-height: calc(100vh - 70px); }
+.admin-sidebar { background: #e6ebe7; padding: 1.5rem; }
+.admin-sidebar nav { display: grid; gap: .5rem; margin-block: 1rem; }
+.admin-sidebar nav a { text-decoration: none; padding: .55rem; color: var(--color-text); border-radius: .4rem; }
+.admin-sidebar nav a.active { background: var(--color-surface); font-weight: 700; }
+.admin-content { padding: clamp(1rem, 3vw, 2rem); }
+.form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1rem; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: start; }
+th, td { padding: .75rem; border-bottom: 1px solid #e6ebe7; text-align: start; white-space: nowrap; }
+@media (max-width: 640px) { .admin-layout { grid-template-columns: 1fr; } .login-panel { margin: 2rem 1rem; } }

@@ -22,7 +22,19 @@ npm run db:validate -w @lena/api
 npm run db:migrate -w @lena/api
 ```
 
-The initial Prisma schema models instruments and courses. The API health endpoint is process-only. Database-backed catalog operations, authentication, administration, uploads, scheduling and PWA installation are upcoming milestones.
+The Prisma schema models instruments, courses, users, and sessions. The API requires `DATABASE_URL`; its health endpoint is process-only.
+
+## First owner account
+
+After running the database migrations, configure `OWNER_EMAIL`, `OWNER_NAME`, and `OWNER_PASSWORD` (at least 12 characters) in `.env`, or supply them to the local terminal environment. Run once:
+
+```sh
+npm run owner:create -w @lena/api
+```
+
+Remove the bootstrap password from the environment file after creating the account. Open `http://localhost:4200/login` after starting the frontend and API. The owner can create and manage staff accounts under `/admin/users`. Each account can change its password under `/account`.
+
+Database-backed catalog operations, media uploads, scheduling, and PWA installation are upcoming milestones. See the [administration change record](doc/changes/2026-12-19-admin-auth.md) for implementation details.
 
 ## Existing React prototype
 
